@@ -1,0 +1,15 @@
+b=120;
+Is=2e-16;
+t=300;
+k=1.38e-23;
+q=1.6e-19;
+vbc=1;
+vt=(k*t)/q;
+a=b/(b+1);
+vbe=0.3:0.001:0.65;
+Ie=-Is*((exp(vbc/vt)-1)-(exp(vbe/vt)-1)/a);
+plot(vbe,Ie);
+grid on ;
+xlabel('base emitter voltage');
+ylabel('emitter current');
+title('npn bjt input charc');
