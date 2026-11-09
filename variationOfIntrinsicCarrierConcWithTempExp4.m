@@ -1,0 +1,13 @@
+nc=2.8e19;
+nv=1e19;
+eg=1.1;
+t=300:10:10000;
+p=t.^1.5;
+x=(nc*nv).^1.5/(300.^1.5);
+y=(2*0.026*t)/300;
+z=exp(-eg./y);
+ni=x.*y.*z;
+semilogy(t,ni);
+xlabel('temp in kelvin');
+ylabel('intrinsic carrier concentration');
+title('intrinsic carrier conc vs temp');
