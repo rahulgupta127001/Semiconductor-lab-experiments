@@ -1,0 +1,15 @@
+Is=power(10,-12);
+n=2;
+kt=0.026;
+vs=1.1;
+Rs=10000;
+RL=10000;
+vd=0:0.001:1.1;
+Id=Is*(exp(vd./(n*kt))-1);
+IL=(vs-vd)./(Rs+RL);
+plot(vd,Id);
+hold on;
+plot(vd,IL);
+grid on;
+xlabel('voltage');
+ylabel('current');
