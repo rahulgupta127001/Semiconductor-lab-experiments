@@ -1,0 +1,16 @@
+clc;
+clear;
+t=300:100:10000;
+na=1e14;
+nd=1e16;
+eion=0.05;
+p=t.*1.5;
+x=((na*nd)*0.5/(300.^1.5));
+y=(2*0.026*t)/300;
+z=exp(-eion./y);
+ne=x.*p.*z;
+semilogy(t,ne);
+xlabel('temp k');
+ylabel('extrinsic carrier conc');
+title('extrinsic carrier conc vs temp');
+grid on;
